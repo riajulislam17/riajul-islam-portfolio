@@ -11,7 +11,7 @@ import { siteConfig, personalInfo } from "@/utils/constants";
 const Skills = dynamic(() => import("@/components/Skills"), { ssr: true });
 const Experience = dynamic(() => import("@/components/Experience"), { ssr: true });
 const Projects = dynamic(() => import("@/components/Projects"), { ssr: true });
-const Testimonials = dynamic(() => import("@/components/Testimonials"), { ssr: true });
+// const Testimonials = dynamic(() => import("@/components/Testimonials"), { ssr: true });
 const GitHubActivity = dynamic(() => import("@/components/GitHubActivity"), { ssr: true });
 const Blog = dynamic(() => import("@/components/Blog"), { ssr: true });
 const Contact = dynamic(() => import("@/components/Contact"), { ssr: true });
@@ -87,9 +87,9 @@ export default function Home() {
           <Skills />
           <Experience />
           <Projects />
-          <Testimonials />
+          {/* <Testimonials /> */}
           <GitHubActivity />
-          <Blog />
+          {/* <Blog /> */}
           <Contact />
         </main>
         <Footer />
